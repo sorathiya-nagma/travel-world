@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelWorld | Login</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<style>
+     /* ===== GoTravel Login Page Styling ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: url("../images/travel_bg.jpg") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 85%;
+  max-width: 1100px;
+  display: flex;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Left Section - Social Media */
+.left {
+  flex: 1;
+  background: linear-gradient(135deg, #007bff, #00b4d8);
+  color: white;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.left h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.left p {
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.social-login a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  color: #007bff;
+  font-weight: 600;
+  text-decoration: none;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.social-login a:hover {
+  background: #e9f5ff;
+}
+
+.social-login img {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+/* Right Section - Login Form */
+.right {
+  flex: 1;
+  padding: 60px 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 350px;
+}
+
+.login-form h2 {
+  color: #007bff;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.login-form input:focus {
+  border-color: #007bff;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.login-form button:hover {
+  background-color: #0056b3;
+}
+
+.login-form p {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.login-form a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.login-form a:hover {
+  text-decoration: underline;
+}
+
+    </style>
+<body>
+  <div class="container">
+    <div class="left">
+      <h1>TravelWorld</h1>
+      <p>Explore the world with us!</p>
+      <div class="social-login">
+        <a href="#"><img src="c:\Users\NAGMA\OneDrive\Pictures\Screenshots\Screenshot 2025-10-24 214016.png" alt="Google"> Login with Google</a>
+        <a href="#"><img src="c:\Users\NAGMA\OneDrive\Pictures\Screenshots\Screenshot 2025-10-24 214051.png" alt="Facebook"> Login with Facebook</a>
+      </div>
+    </div>
+
+    <div class="right">
+      <form action="php/login.php" method="POST" class="login-form">
+        <h2>Login</h2>
+        <input type="email" name="email" placeholder="Enter Email" required>
+        <input type="password" name="password" placeholder="Enter Password" required>
+        <button type="submit">Login</button>
+        <p>Don’t have an account? <a href="register.html">Register here</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

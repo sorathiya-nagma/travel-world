@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popular Places | Travel World</title>
+  <style>
+    :root {
+      --primary: #0077b6;
+      --secondary: #0096c7;
+      --light: #e0f4ff;
+      --white: #fff;
+      --muted: #555;
+      --text: #222;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--white);
+      color: var(--text);
+    }
+
+    header {
+      background: var(--primary);
+      color: var(--white);
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    header h1 {
+      font-size: 34px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 16px;
+      color: #eaf7ff;
+    }
+
+    .places-section {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-head h2 {
+      color: var(--primary);
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* ✅ Grid Layout */
+    .places-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 columns on large screens */
+      gap: 25px;
+    }
+
+    /* ✅ Responsive for Tablets */
+    @media (max-width: 900px) {
+      .places-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* ✅ Responsive for Mobiles */
+    @media (max-width: 600px) {
+      .places-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .place-card {
+      background: var(--light);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .place-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .place-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .place-content {
+      padding: 16px;
+    }
+
+    .place-content h3 {
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .place-content p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .explore-btn {
+      display: inline-block;
+      background: var(--primary);
+      color: var(--white);
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      transition: background 0.3s ease;
+    }
+
+    .explore-btn:hover {
+      background: var(--secondary);
+    }
+
+    footer {
+      margin-top: 50px;
+      text-align: center;
+      padding: 20px;
+      background: var(--primary);
+      color: var(--white);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Travel World</h1>
+    <p>Discover breathtaking destinations across the globe</p>
+  </header>
+
+  <section class="places-section">
+    <div class="section-head">
+      <h2>Popular Places</h2>
+      <p>Explore some of the most loved travel destinations handpicked for you.</p>
+    </div>
+
+    <!-- ✅ Only one .places-grid -->
+    <div class="places-grid">
+
+      <div class="place-card">
+        <img src="https://www.myglobalviewpoint.com/wp-content/uploads/2023/08/Most-Beautiful-Places-in-Paris-featured.jpg" alt="Paris">
+        <div class="place-content">
+          <h3>Paris</h3>
+          <p>The city of lights, love, and art — perfect for romantic getaways and culture lovers.</p>
+          <a href="#" class="explore-btn">Explore</a>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <img src="https://www.roadaffair.com/wp-content/uploads/2019/10/sunset-donggung-palace-wolji-pond-gyeongju-south-korea-shutterstock_1044060244.jpg" alt="South Korea">
+        <div class="place-content">
+          <h3>South Korea</h3>
+          <p>Dynamic cities, culture, and tech innovation all in one destination.</p>
+          <a href="#" class="explore-btn">Explore</a>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <img src="https://th.bing.com/th/id/R.b39ac301303f7ade635667064fd3ba69?rik=nD0DNoKFfPhTiw&riu=http%3a%2f%2fimages.huffingtonpost.com%2f2015-12-15-1450213027-821769-456674c5de1c1803f29395294_stpetersbasilicaromenightcralamy.jpg&ehk=LyJBZp3N3DVhoDV7E1lOgH3xoVROFaYp54JqkvFHDz8%3d&risl=&pid=ImgRaw&r=0" alt="Italy">
+        <div class="place-content">
+          <h3>Italy</h3>
+          <p>Experience art, architecture, and world-famous cuisine in Italy.</p>
+          <a href="#" class="explore-btn">Explore</a>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <img src="https://fthmb.tqn.com/-mGIYOzrmdSLZAFsma1fjoafY7M=/960x0/filters:no_upscale()/163633379-56a3ad7e3df78cf7727e8e9c.jpg" alt="Germany">
+        <div class="place-content">
+          <h3>Germany</h3>
+          <p>From fairy-tale castles to modern cities, Germany has it all.</p>
+          <a href="#" class="explore-btn">Explore</a>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <img src="https://lp-cms-production.imgix.net/2020-11/500pxRF_69947955.jpg?auto=format&fit=crop&sharp=10&vib=20&ixlib=react-8.6.4&w=850&q=23&dpr=4" alt="Canada">
+        <div class="place-content">
+          <h3>Canada</h3>
+          <p>Beautiful landscapes and friendly people make Canada a must-visit.</p>
+          <a href="#" class="explore-btn">Explore</a>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.4TQVKBd2XNTCScPADYbxcQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Goa">
+        <div class="place-content">
+          <h3>Goa</h3>
+          <p>Sun-kissed beaches and fun-filled nights await in Goa.</p>
+          <a href="#" class="explore-btn">Explore</a>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <img src="https://cdn.thecoolist.com/wp-content/uploads/2021/12/Best-Places-to-Visit-in-Switzerland-Bern-960x640.png" alt="Switzerland">
+        <div class="place-content">
+          <h3>Switzerland</h3>
+          <p>Snowy peaks and serene lakes — a dream for nature lovers.</p>
+          <a href="#" class="explore-btn">Explore</a>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.vESV1Bt_JZlBcPrBmI3uCQHaEH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Dubai">
+        <div class="place-content">
+          <h3>Dubai</h3>
+          <p>Experience luxury, desert adventures, and futuristic architecture.</p>
+          <a href="#" class="explore-btn">Explore</a>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <img src=" https://i.pinimg.com/originals/58/5b/d8/585bd80aa9b6fe9f1725ccddd6d8740c.jpg" alt="Spain">
+        <div class="place-content">
+          <h3>Spain</h3>
+          <p>Colorful festivals, amazing food, and lively cities await you.</p>
+          <a href="#" class="explore-btn">Explore</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Travel World. All Rights Reserved.
+  </footer>
+</body>
+</html>

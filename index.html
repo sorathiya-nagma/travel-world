@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f0f8ff;
+  color: #333;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* 🔹 Navbar */
+header {
+  width: 100%;
+  background-color: #007BFF;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #cce5ff;
+}
+
+.login-btn {
+  background: white;
+  color: #007BFF;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 22px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #0056b3;
+  color: white;
+}
+
+/* 🔹 Main Section */
+.main {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  margin-top: 0px; /* space for navbar */
+}
+
+/* 🔹 Choices (left side) */
+.choices {
+  width: 300px;
+  background-color: #e3f2fd;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 40px;
+  gap: 20px;
+  box-shadow: 3px 0 10px rgba(0,0,0,0.1);
+}
+
+.choices h2 {
+  color: #007BFF;
+  font-size: 26px;
+  margin-bottom: 0px;
+}
+
+.choices button {
+  background: white;
+  border: 2px solid #007BFF;
+  color: #007BFF;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 16px;
+  width: 200px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.choices button:hover {
+  background: #007BFF;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* 🔹 Image Area (fills remaining screen) */
+.image-area {
+  flex: 1%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.image-area img {
+  width: 1000%;
+  height: 1000%;
+  object-fit: cover;
+  animation: zoom 50s infinite alternate ease-in-out;
+}
+
+/* 🔹 Smooth zoom animation */
+@keyframes zoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.15); }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f0f8ff;
+  font-family: Arial, sans-serif;
+}
+
+ .marquee {
+      width: 1500px;
+      height: 750px;          /* visible window */
+      overflow: hidden;
+      border: 1px solid #ccc;
+      position: relative;
+    }
+
+    .marquee__track {
+      display: flex;
+      flex-direction: column;
+      /* Duplicate content technique: content repeated so animation loops smoothly */
+      animation: scrollUp 10s linear infinite;
+    }
+
+    .marquee__track img {
+      width: 100%;
+      height: auto;
+      margin: 0;
+      display: block;
+    }
+
+    /* When the track length equals double the visible content, translateY(-50%) loops nicely */
+    @keyframes scrollUp {
+      0%   { transform: translateY(0%); }
+      100% { transform: translateY(-50%); }
+    }
+
+    /* Pause animation on hover */
+    .marquee:hover .marquee__track {
+      animation-play-state: paused;
+    }
+
+</style>
+<body>
+
+  <!-- 🔹 Blue Navbar -->
+  <header>
+    <div class="logo">🌍 TravelWorld</div>
+    <nav>
+      <a href="#">Home</a>
+    
+      <a href="about_us.html">About us</a>
+      
+      <a href="contactus.html">Contact us</a>
+    </nav>
+      <h1>TravelWorld</h1>
+      <a href="login.html">
+    <button class="login-btn">Login</button>
+    </a>
+  </header>
+
+  <!-- 🔹 Main Section -->
+  <section class="main">
+    <div class="choices">
+      <h2>Explore</h2>
+      <a href="popular_place.html"><button>Popular Places</button></a>
+      <a href="book_flight.html"><button>Book Flights</button></a>
+      <a href="room.html"><button>Book rooms</button>
+      <a href="pakege.html"><button>Travel Packages</button>
+      <a href="food.html"><button>food</button></a>
+    </div>
+<div class="marquee">
+    <div class="marquee__track" aria-hidden="true">
+      <!-- Original content -->
+<img src="https://tse4.mm.bing.net/th/id/OIP.MSorF4VXmrmm82lUTOfMZwHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+<img src="https://tse3.mm.bing.net/th/id/OIP.jNlfs4LCabANVTUGu0BC5wHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+<img src="https://dfluxuryhomes.com/wp-content/uploads/2020/02/img_coastal_groves_lifestyle.jpg" alt="">
+<img src="https://tse2.mm.bing.net/th/id/OIP.z86Cvfr-s8Q5BnJHrcjq9QHaD_?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+<img src="https://tse1.mm.bing.net/th/id/OIP.cA4DczcuifhoGm80m0Uu8QHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+
+<!-- Duplicate images for loop -->
+<img src="https://tse4.mm.bing.net/th/id/OIP.MSorF4VXmrmm82lUTOfMZwHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+<img src="https://tse3.mm.bing.net/th/id/OIP.jNlfs4LCabANVTUGu0BC5wHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+<img src="https://dfluxuryhomes.com/wp-content/uploads/2020/02/img_coastal_groves_lifestyle.jpg" alt="">
+<img src="https://tse2.mm.bing.net/th/id/OIP.z86Cvfr-s8Q5BnJHrcjq9QHaD_?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+<img src="https://tse1.mm.bing.net/th/id/OIP.cA4DczcuifhoGm80m0Uu8QHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+
+    </div>
+  </div>
+    
+  </section>
+
+</body>
+</html>

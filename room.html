@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms | Travel World</title>
+  <style>
+    :root {
+      --primary: #0077b6;
+      --secondary: #0096c7;
+      --muted: #666;
+      --bg: #f9f9f9;
+      --text: #222;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    header p {
+      margin-top: 4px;
+      font-size: 16px;
+      color: #e0f7ff;
+    }
+
+    .room-section {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+    }
+
+    /* ✅ 3 Columns × 3 Rows Grid */
+    .room-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    /* Responsive for smaller screens */
+    @media (max-width: 992px) {
+      .room-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .room-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .room-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .room-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .room-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .room-content {
+      padding: 16px;
+    }
+
+    .room-content h3 {
+      margin: 0 0 8px;
+      color: var(--primary);
+    }
+
+    .room-content p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .room-content .price {
+      font-weight: 600;
+      color: var(--secondary);
+      margin-bottom: 12px;
+    }
+
+    .book-btn {
+      display: inline-block;
+      padding: 8px 14px;
+      background: var(--primary);
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: background 0.3s ease;
+    }
+
+    .book-btn:hover {
+      background: var(--secondary);
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      padding: 20px;
+      background: #eee;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Travel World</h1>
+    <p>Your stay, your comfort — explore our rooms</p>
+  </header>
+
+  <section class="room-section">
+    <div class="section-head">
+      <h2>Our Rooms</h2>
+      <div style="color:var(--muted); font-size:14px;">Choose your perfect stay</div>
+    </div>
+
+    <div class="room-grid">
+      <!-- ✅ 9 Rooms (3x3 layout) -->
+      <div class="room-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.h2HxDitlCQpPicGXfScsRAHaFj?pid=ImgDet&w=181&h=135&c=7&dpr=1.4&o=7&rm=3" alt="Studio Room">
+        <div class="room-content">
+          <h3>Gaming Room</h3>
+          <p>Cozy and stylish room for solo travelers.</p>
+          <div class="price">₹8,500 / night</div>
+          <a href="roomdetails.html" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.0W3aLEWo8VvQR89GGgsHIwHaEo?pid=ImgDet&w=181&h=113&c=7&dpr=1.4&o=7&rm=3" alt="VIP Room">
+        <div class="room-content">
+          <h3>VIP Room</h3>
+          <p>Luxury comfort and premium design for elite guests.</p>
+          <div class="price">₹50,500 / night</div>
+          <a href="roomdetails.html" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.i6e2pP4oNggzHGGgJ7M0IgHaE8?pid=ImgDet&w=181&h=120&c=7&dpr=1.4&o=7&rm=3" alt="Family Room">
+        <div class="room-content">
+          <h3>Family Room</h3>
+          <p>Spacious room perfect for family stays.</p>
+          <div class="price">₹10,500 / night</div>
+          <a href="roomdetails.html" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.zMuTF1GHT8NpIQmKI7c5nQHaEh?pid=ImgDet&w=181&h=110&c=7&dpr=1.4&o=7&rm=3" alt="Deluxe Room">
+        <div class="room-content">
+          <h3>Deluxe Room</h3>
+          <p>Elegant interiors with a sea view balcony.</p>
+          <div class="price">₹3,500 / night</div>
+          <a href="roomdetails.html" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.EbzzQDLCh-tsVArN0Nyo1AHaE8?pid=ImgDet&w=181&h=120&c=7&dpr=1.4&o=7&rm=3" alt="Family Suite">
+        <div class="room-content">
+          <h3>Family Suite</h3>
+          <p>Large suite with living area and city view.</p>
+          <div class="price">₹13,200 / night</div>
+          <a href="roomdetails.html" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <img src=" https://tse2.mm.bing.net/th/id/OIP.phCg52XqDFHfx-uA3QgApQHaEU?pid=ImgDet&w=181&h=105&c=7&dpr=1.4&o=7&rm=3" alt="Luxury Villa">
+        <div class="room-content">
+          <h3>Luxury Villa</h3>
+          <p>Private pool, garden, and premium amenities.</p>
+          <div class="price">₹12,000 / night</div>
+          <a href="roomdetails.html" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <img src=" https://tse2.mm.bing.net/th/id/OIP.OgC86W7gvTOYH2ziPjrukQHaEo?pid=ImgDet&w=181&h=113&c=7&dpr=1.4&o=7&rm=3" alt="Ocean View Room">
+        <div class="room-content">
+          <h3>Ocean View Room</h3>
+          <p>Wake up to stunning ocean views.</p>
+          <div class="price">₹20,000 / night</div>
+          <a href="roomdetails.html" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.a-bT8aOkIe10CcuqrHGfMAHaGE?pid=ImgDet&w=181&h=148&c=7&dpr=1.4&o=7&rm=3" alt="Garden Room">
+        <div class="room-content">
+          <h3>Garden Room</h3>
+          <p>Enjoy peaceful mornings with garden views.</p>
+          <div class="price">₹14,000 / night</div>
+          <a href="roomdetails.html" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <img src=" https://tse2.mm.bing.net/th/id/OIP.nDoxUDwCRj7B2s5qINacwAHaE8?pid=ImgDet&w=181&h=120&c=7&dpr=1.4&o=7&rm=3" alt="Pool Room">
+        <div class="room-content">
+          <h3>Pool Room</h3>
+          <p>Private pool access for luxury comfort.</p>
+          <div class="price">₹15,000 / night</div>
+          <a href="roomdetails.html" class="book-btn">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Travel World. All Rights Reserved.
+  </footer>
+</body>
+</html>

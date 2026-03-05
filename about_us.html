@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Us</title>
+  <meta name="description" content="About BlueVoyage — passionate travelers building unforgettable trips with local partners and sustainable practices." />
+
+  <!-- Optional: swap to your preferred font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #f6fbff;
+      --card: #ffffff;
+      --blue-50: #eaf6ff;
+      --blue-100: #d7eeff;
+      --blue-200: #bfe0ff;
+      --blue-400: #3aa0ff;
+      --blue-500: #1976d2;
+      --blue-600: #155fae;
+      --muted: #6b7280;
+      --glass: rgba(255,255,255,0.7);
+      --radius: 14px;
+      --shadow: 0 6px 20px rgba(19,40,77,0.08);
+      --max-width: 1100px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,var(--bg),#eef8ff 60%);
+      color:#0f1724;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:24px;
+      display:flex;
+      justify-content:center;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+    }
+
+    /* Top nav */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:28px;
+    }
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      text-decoration:none;
+      color:var(--blue-600);
+    }
+    .logo{
+      width:44px;height:44px;border-radius:10px;
+      background:linear-gradient(135deg,var(--blue-400),var(--blue-600));
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;
+      box-shadow: var(--shadow);
+    }
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{color:var(--muted); text-decoration:none; padding:8px 10px; border-radius:8px}
+    nav a:hover, nav a:focus{background:var(--blue-50); color:var(--blue-600); outline:none}
+
+    /* Hero */
+    .hero{
+      background:linear-gradient(90deg, rgba(25,118,210,0.06), rgba(58,160,255,0.03));
+      border-radius:var(--radius);
+      padding:28px;
+      display:flex;
+      gap:28px;
+      align-items:center;
+      box-shadow: var(--shadow);
+      margin-bottom:24px;
+    }
+    .hero-left{flex:1;min-width:260px}
+    .eyebrow{display:inline-block;background:var(--blue-50);color:var(--blue-600);padding:6px 10px;border-radius:999px;font-size:13px;margin-bottom:12px}
+    h1{font-size:28px;margin:0 0 10px;line-height:1.12;color:var(--blue-600)}
+    p.lead{margin:0 0 18px;color:var(--muted)}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;padding:11px 16px;border-radius:12px;
+      border:0;cursor:pointer;font-weight:600;text-decoration:none;
+      box-shadow:none;
+    }
+    .btn-primary{background:linear-gradient(90deg,var(--blue-500),var(--blue-600)); color:white}
+    .btn-ghost{background:transparent;border:1px solid rgba(25,118,210,0.12); color:var(--blue-600)}
+
+    .hero-right{
+      width:340px;
+      background:linear-gradient(180deg,var(--card),rgba(255,255,255,0.9));
+      padding:16px;border-radius:12px;box-shadow:var(--shadow);
+    }
+    .stats{display:flex;gap:12px;flex-wrap:wrap}
+    .stat{
+      flex:1;min-width:100px;padding:10px;border-radius:10px;background:linear-gradient(180deg,var(--blue-50),var(--card));
+      text-align:center;
+    }
+    .stat strong{display:block;font-size:18px;color:var(--blue-600)}
+
+    /* sections */
+    section{margin-bottom:22px}
+    .grid{
+      display:grid;
+      gap:18px;
+    }
+
+    /* values / features */
+    .features{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .feature{
+      background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow);
+      display:flex;gap:12px;align-items:flex-start;
+    }
+    .feature svg{flex-shrink:0; width:44px;height:44px;border-radius:10px;padding:8px;background:linear-gradient(180deg,var(--blue-50),var(--blue-100));}
+    .feature h3{margin:0 0 6px;font-size:16px;color:var(--blue-600)}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+
+    /* team */
+    .team{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+    .member{
+      background:linear-gradient(180deg,var(--card),#fbfeff);padding:14px;border-radius:12px;text-align:center;box-shadow:var(--shadow)
+    }
+    .avatar{
+      width:84px;height:84px;border-radius:18px;margin:0 auto 10px;display:block;
+      background:linear-gradient(135deg,var(--blue-400),var(--blue-600));color:white;font-weight:700;font-size:20px;line-height:84px;
+    }
+    .member h4{margin:6px 0 4px;font-size:15px}
+    .member p{margin:0;color:var(--muted);font-size:13px}
+
+    /* testimonials */
+    .testimonials{grid-template-columns:1fr;gap:12px}
+    .testimonial{
+      background:linear-gradient(180deg,var(--card),#fff);padding:16px;border-radius:12px;box-shadow:var(--shadow);
+    }
+    .quote{font-style:italic;color:var(--muted)}
+
+    /* CTA footer */
+    .cta{
+      display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:linear-gradient(180deg,#eaf6ff,white);padding:16px;border-radius:12px;box-shadow:var(--shadow)
+    }
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{flex-direction:column}
+      .hero-right{width:100%}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+      nav{order:2;width:100%;justify-content:space-between}
+    }
+
+    /* accessibility */
+    a:focus, button:focus { outline:3px solid rgba(25,118,210,0.18); outline-offset:3px; }
+  </style>
+</head>
+<body>
+  <main class="container" id="content">
+    <header>
+      <a class="brand" href="#" aria-label="Travel World">
+        <div class="logo" aria-hidden="true">TW</div>
+        <div>
+          <div style="font-weight:700;color:var(--blue-600)">Travel World</div>
+          <div style="font-size:12px;color:var(--muted)">Discover. Respect. Return.</div>
+        </div>
+      </a>
+
+      
+    </header>
+
+    <section class="hero" id="about">
+      <div class="hero-left">
+        <span class="eyebrow">About Us</span>
+        <h1>We craft travel that matters — for people & planet</h1>
+        <p class="lead">BlueVoyage plans thoughtful journeys with local partners, low-impact choices, and unforgettable experiences. We blend safety, sustainability, and serendipity so you travel lighter and return richer.</p>
+
+        <div class="cta-row" role="group" aria-label="Primary actions">
+          <a class="btn btn-primary" href="#contact">Plan your trip</a>
+          <a class="btn btn-ghost" href="#values">Our approach</a>
+        </div>
+
+        <p style="margin-top:12px;font-size:13px;color:var(--muted)">Founded in 2015 — team across 8 countries — certified sustainable partner network.</p>
+      </div>
+
+      <aside class="hero-right" aria-labelledby="quick-stats">
+        <h3 id="quick-stats" style="margin:0 0 12px;color:var(--blue-600)">Quick stats</h3>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem">
+            <strong>12k+</strong>
+            <small>Travelers guided</small>
+          </div>
+          <div class="stat" role="listitem">
+            <strong>48</strong>
+            <small>Countries visited</small>
+          </div>
+          <div class="stat" role="listitem">
+            <strong>4.9 ★</strong>
+            <small>Average rating</small>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="values">
+      <h2 style="margin:0 0 12px;color:var(--blue-600)">How we travel</h2>
+      <div class="grid features">
+        <article class="feature" aria-labelledby="f1">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="24" height="24" rx="6"/></svg>
+          <div>
+            <h3 id="f1">Local-first partnerships</h3>
+            <p>We partner with locally-owned guides, family-run lodges and artisans — money stays in communities.</p>
+          </div>
+        </article>
+
+        <article class="feature" aria-labelledby="f2">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="24" height="24" rx="6"/></svg>
+          <div>
+            <h3 id="f2">Low-impact itineraries</h3>
+            <p>Smaller groups, cleaner transport choices, and options to offset or reduce carbon use.</p>
+          </div>
+        </article>
+
+        <article class="feature" aria-labelledby="f3">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="24" height="24" rx="6"/></svg>
+          <div>
+            <h3 id="f3">Safety & support</h3>
+            <p>24/7 traveler support and pre-trip planning to reduce surprises and maximize joy.</p>
+          </div>
+        </article>
+
+        <article class="feature" aria-labelledby="f4">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="24" height="24" rx="6"/></svg>
+          <div>
+            <h3 id="f4">Authentic experiences</h3>
+            <p>Meaningful cultural exchanges, off-grid stays, and activities that create real local value.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="team">
+      <h2 style="margin:0 0 12px;color:var(--blue-600)">Meet the team</h2>
+      <div class="grid team">
+        <article class="member" aria-labelledby="m1">
+          <div class="avatar" role="img" aria-label="Photo of Maya">M</div>
+          <h4 id="m1">Nagma Sorathiya</h4>
+          <p>Founder & CEO — trip designer and mindful-travel advocate.</p>
+        </article>
+
+        <article class="member" aria-labelledby="m2">
+          <div class="avatar" role="img" aria-label="Photo of Daniel">D</div>
+          <h4 id="m2">Pandya Mahi</h4>
+          <p>Head of Operations — logistics, safety, and partner relations.</p>
+        </article>
+
+        <article class="member" aria-labelledby="m3">
+          <div class="avatar" role="img" aria-label="Photo of Fatima">F</div>
+          <h4 id="m3">Fatima Al-Masri</h4>
+          <p>Community Partnerships — local sourcing & sustainable impact.</p>
+        </article>
+
+        <article class="member" aria-labelledby="m4">
+          <div class="avatar" role="img" aria-label="Photo of Leo">L</div>
+          <h4 id="m4">Leo Martins</h4>
+          <p>Content & Storytelling — photos, guides, and trip journals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-label="Testimonials">
+      <h2 style="margin:0 0 12px;color:var(--blue-600)">What travelers say</h2>
+      <div class="grid testimonials">
+        <blockquote class="testimonial">
+          <p class="quote">"BlueVoyage arranged a small-group tour that felt tailor-made — the guides were incredible and everything ran smoothly."</p>
+          <footer style="margin-top:10px;font-size:13px;color:var(--muted)">— Priya R., India</footer>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <p class="quote">"We loved the local homestay and the community projects we visited — a thoughtful and responsible trip."</p>
+          <footer style="margin-top:10px;font-size:13px;color:var(--muted)">— Mark S., UK</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="contact" class="cta" aria-labelledby="contact-heading">
+      <div>
+        <h3 id="contact-heading" style="margin:0 0 6px;color:var(--blue-600)">Ready to plan your next trip?</h3>
+        <p style="margin:0;color:var(--muted)">Tell us where you want to go and we'll craft a sustainable itinerary for your group.</p>
+      </div>
+
+      <form style="display:flex;gap:8px;align-items:center" action="#" method="post" onsubmit="event.preventDefault(); alert('Thanks! We will be in touch.');">
+        <label for="email" class="sr-only" style="position:absolute;left:-9999px">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@domain.com" required style="padding:10px 12px;border-radius:10px;border:1px solid rgba(10,20,40,0.06);min-width:200px" />
+        <button class="btn btn-primary" type="submit">Contact us</button>
+      </form>
+    </section>
+
+    <footer style="margin-top:18px;text-align:center;color:var(--muted);font-size:13px">
+      © <span id="year"></span> BlueVoyage. All rights reserved.
+    </footer>
+  </main>
+
+  <script>
+    // small JS: populate year and accessible enhancements
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // keyboard focus helper for "sr-only" label class if used later
+    (function(){
+      const els = document.querySelectorAll('.sr-only');
+      els.forEach(e => e.setAttribute('aria-hidden','true'));
+    })();
+  </script>
+</body>
+</html>
